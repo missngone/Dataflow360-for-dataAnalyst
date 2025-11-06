@@ -1,0 +1,14 @@
+# Environnements virtuels
+venv/
+dataanalystvenv/
+
+# Fichiers temporaires
+__pycache__/
+*.pyc
+
+# Données brutes
+*.csv
+
+# Configurations locales
+.env
+
